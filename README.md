@@ -64,7 +64,7 @@ The main objective is to understand version control, manage repositories, work w
 | 02  | [Git Installation &amp; Configuration](02-git-installation-configuration/) | 6      | Completed   |
 | 03  | [Repository Management](03-repository-management/)                         | 12     | Completed   |
 | 04  | [Essential Git Commands](04-essential-git-commands/)                        | 13     | Completed |
-| 05  | Remote Repository Management                                              | 10     | Not started |
+| 05  | Remote Repository Management                                              | 10     | In progress |
 | 06  | Branching & Merging                                                       | 13     | Not started |
 | 07  | GitHub Collaboration                                                      | 10     | Not started |
 | 08  | [GitHub Repository Management](08-github-repository-management/)            | 11     | In progress (3/11) |
@@ -245,7 +245,7 @@ The main objective is to understand version control, manage repositories, work w
 | 02. Git Installation & Configuration | 6 / 6              | 100%            | Completed             |
 | 03. Repository Management            | 12 / 12             | 100%            | Completed             |
 | 04. Essential Git Commands           | 13 / 13            | 100%            | Completed |
-| 05. Remote Repository Management     | 0 / 10             | 0%              | Not started           |
+| 05. Remote Repository Management     | 0 / 10             | 0%              | In progress          |
 | 06. Branching & Merging              | 0 / 13             | 0%              | Not started           |
 | 07. GitHub Collaboration             | 0 / 10             | 0%              | Not started           |
 | 08. GitHub Repository Management     | 3 / 11             | 27.3%           | In progress           |
@@ -284,7 +284,7 @@ GitHub-learning/
 │   ├── README.md
 │   └── 01–12 official topic notebooks (.ipynb)
 ├── 04-essential-git-commands/             (learning completed: 13 topics; documentation improvements in progress)
-├── 05-remote-repository-management/       (planned)
+├── 05-remote-repository-management/       (in progress: Topic 01 documentation)
 ├── 06-branching-merging/                  (planned)
 ├── 07-github-collaboration/               (planned)
 ├── 08-github-repository-management/       (in progress: 3 of 11 topics)
