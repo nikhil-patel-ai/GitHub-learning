@@ -63,7 +63,7 @@ The main objective is to understand version control, manage repositories, work w
 | 01  | [Git &amp; GitHub Fundamentals](01-git-github-fundamentals/)               | 9      | Completed   |
 | 02  | [Git Installation &amp; Configuration](02-git-installation-configuration/) | 6      | Completed   |
 | 03  | [Repository Management](03-repository-management/)                         | 12     | Completed   |
-| 04  | [Essential Git Commands](04-essential-git-commands/)                        | 13     | Completed (documentation improvements in progress) |
+| 04  | [Essential Git Commands](04-essential-git-commands/)                        | 13     | Completed |
 | 05  | Remote Repository Management                                              | 10     | Not started |
 | 06  | Branching & Merging                                                       | 13     | Not started |
 | 07  | GitHub Collaboration                                                      | 10     | Not started |
@@ -244,7 +244,7 @@ The main objective is to understand version control, manage repositories, work w
 | 01. Git & GitHub Fundamentals        | 9 / 9              | 100%            | Completed             |
 | 02. Git Installation & Configuration | 6 / 6              | 100%            | Completed             |
 | 03. Repository Management            | 12 / 12             | 100%            | Completed             |
-| 04. Essential Git Commands           | 13 / 13            | 100%            | Completed (documentation improvements in progress) |
+| 04. Essential Git Commands           | 13 / 13            | 100%            | Completed |
 | 05. Remote Repository Management     | 0 / 10             | 0%              | Not started           |
 | 06. Branching & Merging              | 0 / 13             | 0%              | Not started           |
 | 07. GitHub Collaboration             | 0 / 10             | 0%              | Not started           |
@@ -255,7 +255,7 @@ The main objective is to understand version control, manage repositories, work w
 | 12. Real-World Projects & Practice   | 0 / 7              | 0%              | Not started           |
 | **Overall**                    | **43 / 124** | **34.7%** | **In progress** |
 
-**Current learning position:** Module 04 – documentation improvement pass. Learning progress remains 13/13 topics completed; existing notebooks and module documentation are being refined without repeating completed lessons. Module 05–07 learning and documentation are still pending. In Module 08, GitHub Issues, Issue Labels and Milestones, and GitHub Projects were practised and their notebooks are uploaded; topics 01–07 and 11 remain pending.
+**Current learning position:** Module 05 – Remote Repository Management, Topic 01: Understanding Remote Repositories. Module 04 learning and documentation review are complete (13/13). Module 05–07 learning and documentation are pending. In Module 08, GitHub Issues, Issue Labels and Milestones, and GitHub Projects were practised and their notebooks are uploaded; topics 01–07 and 11 remain pending.
 
 **Mandatory topic-by-topic documentation workflow:**
 
