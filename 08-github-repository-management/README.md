@@ -22,14 +22,14 @@ Learn to manage a GitHub repository professionally, configure its collaboration 
 | 06 | Managing Tags | Not started |
 | 07 | GitHub Discussions | Not started |
 | 08 | GitHub Issues | Completed – documentation uploaded |
-| 09 | Issue Labels and Milestones | Completed – documentation pending |
+| 09 | Issue Labels and Milestones | Completed – documentation uploaded |
 | 10 | GitHub Projects | Completed – documentation pending |
 | 11 | Repository Insights and Analytics | Not started |
 
 ## Topic Notebooks
 
 1. [GitHub Issues](08_github_issues.ipynb)
-2. [Issue Labels and Milestones](09_issue_labels_and_milestones.ipynb) – pending documentation
+2. [Issue Labels and Milestones](09_issue_labels_and_milestones.ipynb)
 3. [GitHub Projects](10_github_projects.ipynb) – pending documentation
 
 ## Practical Repository
