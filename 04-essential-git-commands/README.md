@@ -49,10 +49,10 @@ Learn essential Git commands for repository initialization, file tracking, commi
 
 ## Progress Tracker
 
-- [X] Part 1 - Basic Git Commands (Topics 01–07)
-- [X] Part 2 - Advanced Git Commands (Topics 08–13)
+- [ ] Part 1 - Basic Git Commands (Topics 01–07) — revalidation pending
+- [ ] Part 2 - Advanced Git Commands (Topics 08–13) — revalidation pending
 
-**Module Progress:** 13/13 topics documented and completed
+**Module Progress:** 0/13 topics revalidated during the improvement pass
 
 ## Notebook Contents
 
