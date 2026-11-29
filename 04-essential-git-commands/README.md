@@ -49,10 +49,12 @@ Learn essential Git commands for repository initialization, file tracking, commi
 
 ## Progress Tracker
 
-- [ ] Part 1 - Basic Git Commands (Topics 01–07) — revalidation pending
-- [ ] Part 2 - Advanced Git Commands (Topics 08–13) — revalidation pending
+- [X] Part 1 - Basic Git Commands (Topics 01–07)
+- [X] Part 2 - Advanced Git Commands (Topics 08–13)
 
-**Module Progress:** 0/13 topics revalidated during the improvement pass
+**Learning Progress:** 13/13 topics completed
+
+**Documentation Quality:** Improvement pass in progress; existing notebooks are being refined without repeating completed lessons.
 
 ## Notebook Contents
 
@@ -62,7 +64,7 @@ Each notebook includes:
 - Concise theory and terminology
 - Commands and syntax
 - Practical examples
-- Actual practice and expected outputs
+- Practical terminal commands and clearly labelled expected results (actual outputs are learner-recorded)
 - Troubleshooting
 - Interview questions
 - Exercises
