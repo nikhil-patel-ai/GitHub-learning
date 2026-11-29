@@ -67,7 +67,7 @@ The main objective is to understand version control, manage repositories, work w
 | 05  | Remote Repository Management                                              | 10     | Not started |
 | 06  | Branching & Merging                                                       | 13     | Not started |
 | 07  | GitHub Collaboration                                                      | 10     | Not started |
-| 08  | GitHub Repository Management                                              | 11     | Not started |
+| 08  | GitHub Repository Management                                              | 11     | In progress (3/11) |
 | 09  | Advanced Git Concepts                                                     | 12     | Not started |
 | 10  | GitHub Actions & CI/CD                                                    | 11     | Not started |
 | 11  | Professional Git Workflow                                                 | 10     | Not started |
@@ -178,9 +178,9 @@ The main objective is to understand version control, manage repositories, work w
 - [ ] Creating GitHub Releases
 - [ ] Managing Tags
 - [ ] GitHub Discussions
-- [ ] GitHub Issues
-- [ ] Issue Labels and Milestones
-- [ ] GitHub Projects
+- [X] GitHub Issues
+- [X] Issue Labels and Milestones
+- [X] GitHub Projects
 - [ ] Repository Insights and Analytics
 
 #### 09. Advanced Git Concepts
@@ -248,16 +248,25 @@ The main objective is to understand version control, manage repositories, work w
 | 05. Remote Repository Management     | 0 / 10             | 0%              | Not started           |
 | 06. Branching & Merging              | 0 / 13             | 0%              | Not started           |
 | 07. GitHub Collaboration             | 0 / 10             | 0%              | Not started           |
-| 08. GitHub Repository Management     | 0 / 11             | 0%              | Not started           |
+| 08. GitHub Repository Management     | 3 / 11             | 27.3%           | In progress           |
 | 09. Advanced Git Concepts            | 0 / 12             | 0%              | Not started           |
 | 10. GitHub Actions & CI/CD           | 0 / 11             | 0%              | Not started           |
 | 11. Professional Git Workflow        | 0 / 10             | 0%              | Not started           |
 | 12. Real-World Projects & Practice   | 0 / 7              | 0%              | Not started           |
-| **Overall**                    | **27 / 124** | **21.8%** | **In progress** |
+| **Overall**                    | **30 / 124** | **24.2%** | **In progress** |
 
-**Current learning position:** Module 04, Topic 01 – Essential Git Commands.
+**Current learning position:** Module 08 – GitHub Repository Management. Hands-on practice completed: GitHub Issues, Issue Labels and Milestones, and GitHub Projects (including Assignees and Types as related concepts). The corresponding topic documentation must be brought up to date before starting another topic.
 
-*The tracker is updated together with each completed notebook.*
+**Mandatory topic-by-topic documentation workflow:**
+
+1. Complete one topic and its practical exercise.
+2. Create or update that topic's numbered Jupyter notebook.
+3. Update the module `README.md` and this root `README.md` progress tracker.
+4. Push the documentation to GitHub immediately.
+5. Verify the uploaded files and commit on GitHub.
+6. Start the next topic only after upload and verification.
+
+*Never wait for the whole module to finish before uploading. If a topic's documentation is not uploaded and verified, the next topic does not begin.*
 
 ---
 
@@ -323,6 +332,7 @@ Every topic follows a practical, step-by-step approach.
 5. **GitHub Practice:** Update and manage the online repository.
 6. **Verification:** Verify changes, commits and repository history.
 7. **Exercise:** Complete practical tasks and quizzes.
+8. **Document and Upload:** Update the topic notebook, module README and root progress tracker; push and verify all changes before moving to the next topic.
 
 Each topic notebook documents the topic in this order: information table, learning objectives, key terminology, concept explanation, commands and syntax, comparisons, practical work, common mistakes and troubleshooting, best practices and warnings, exercises, interview questions with answers, and a summary.
 
