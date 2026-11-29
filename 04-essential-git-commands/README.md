@@ -64,7 +64,8 @@ Each notebook includes:
 - Concise theory and terminology
 - Commands and syntax
 - Practical examples
-- Practical terminal commands and clearly labelled expected results (actual outputs are learner-recorded)
+- Terminal commands in Markdown blocks (run them in PowerShell, Git Bash, or the VS Code terminal—not as Python cells or with Jupyter Run All)
+- Clearly labelled expected results; actual outputs are recorded by the learner
 - Troubleshooting
 - Interview questions
 - Exercises
