@@ -255,7 +255,7 @@ The main objective is to understand version control, manage repositories, work w
 | 12. Real-World Projects & Practice   | 0 / 7              | 0%              | Not started           |
 | **Overall**                    | **43 / 124** | **34.7%** | **In progress** |
 
-**Current learning position:** Module 08 – GitHub Repository Management. Hands-on practice completed: GitHub Issues, Issue Labels and Milestones, and GitHub Projects (including Assignees and Types as related concepts). Documentation for Issues is uploaded; Labels & Milestones and Projects documentation is pending. Modules 05–07 have not yet been completed.
+**Current learning position:** Module 08 – GitHub Repository Management. Hands-on practice completed: GitHub Issues, Issue Labels and Milestones, and GitHub Projects (including Assignees and Types as related concepts). Documentation for Issues and Labels & Milestones is uploaded; Projects documentation is pending. Modules 05–07 have not yet been completed.
 
 **Mandatory topic-by-topic documentation workflow:**
 
