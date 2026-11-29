@@ -255,7 +255,7 @@ The main objective is to understand version control, manage repositories, work w
 | 12. Real-World Projects & Practice   | 0 / 7              | 0%              | Not started           |
 | **Overall**                    | **43 / 124** | **34.7%** | **In progress** |
 
-**Current learning position:** Module 05 – Remote Repository Management, Topic 01: Understanding Remote Repositories. Module 04 learning and documentation review are complete (13/13). Module 05–07 learning and documentation are pending. In Module 08, GitHub Issues, Issue Labels and Milestones, and GitHub Projects were practised and their notebooks are uploaded; topics 01–07 and 11 remain pending.
+**Current learning position:** Module 05 – Remote Repository Management. Topic 01: Understanding Remote Repositories completed and documented (1/10). Topics 02–10 are pending. Module 04 is complete (13/13).
 
 **Mandatory topic-by-topic documentation workflow:**
 
