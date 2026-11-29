@@ -63,11 +63,11 @@ The main objective is to understand version control, manage repositories, work w
 | 01  | [Git &amp; GitHub Fundamentals](01-git-github-fundamentals/)               | 9      | Completed   |
 | 02  | [Git Installation &amp; Configuration](02-git-installation-configuration/) | 6      | Completed   |
 | 03  | [Repository Management](03-repository-management/)                         | 12     | Completed   |
-| 04  | Essential Git Commands                                                    | 13     | Not started |
+| 04  | [Essential Git Commands](04-essential-git-commands/)                        | 13     | Completed |
 | 05  | Remote Repository Management                                              | 10     | Not started |
 | 06  | Branching & Merging                                                       | 13     | Not started |
 | 07  | GitHub Collaboration                                                      | 10     | Not started |
-| 08  | GitHub Repository Management                                              | 11     | In progress (3/11) |
+| 08  | [GitHub Repository Management](08-github-repository-management/)            | 11     | In progress (3/11) |
 | 09  | Advanced Git Concepts                                                     | 12     | Not started |
 | 10  | GitHub Actions & CI/CD                                                    | 11     | Not started |
 | 11  | Professional Git Workflow                                                 | 10     | Not started |
@@ -244,7 +244,7 @@ The main objective is to understand version control, manage repositories, work w
 | 01. Git & GitHub Fundamentals        | 9 / 9              | 100%            | Completed             |
 | 02. Git Installation & Configuration | 6 / 6              | 100%            | Completed             |
 | 03. Repository Management            | 12 / 12             | 100%            | Completed             |
-| 04. Essential Git Commands           | 0 / 13             | 0%              | Not started           |
+| 04. Essential Git Commands           | 13 / 13            | 100%            | Completed             |
 | 05. Remote Repository Management     | 0 / 10             | 0%              | Not started           |
 | 06. Branching & Merging              | 0 / 13             | 0%              | Not started           |
 | 07. GitHub Collaboration             | 0 / 10             | 0%              | Not started           |
@@ -253,9 +253,9 @@ The main objective is to understand version control, manage repositories, work w
 | 10. GitHub Actions & CI/CD           | 0 / 11             | 0%              | Not started           |
 | 11. Professional Git Workflow        | 0 / 10             | 0%              | Not started           |
 | 12. Real-World Projects & Practice   | 0 / 7              | 0%              | Not started           |
-| **Overall**                    | **30 / 124** | **24.2%** | **In progress** |
+| **Overall**                    | **43 / 124** | **34.7%** | **In progress** |
 
-**Current learning position:** Module 08 – GitHub Repository Management. Hands-on practice completed: GitHub Issues, Issue Labels and Milestones, and GitHub Projects (including Assignees and Types as related concepts). The corresponding topic documentation must be brought up to date before starting another topic.
+**Current learning position:** Module 08 – GitHub Repository Management. Hands-on practice completed: GitHub Issues, Issue Labels and Milestones, and GitHub Projects (including Assignees and Types as related concepts). Documentation for Issues is uploaded; Labels & Milestones and Projects documentation is pending. Modules 05–07 have not yet been completed.
 
 **Mandatory topic-by-topic documentation workflow:**
 
