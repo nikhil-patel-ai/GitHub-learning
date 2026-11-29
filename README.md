@@ -113,19 +113,19 @@ The main objective is to understand version control, manage repositories, work w
 
 #### 04. Essential Git Commands
 
-- [ ] `git init`
-- [ ] `git status`
-- [ ] `git add`
-- [ ] `git commit`
-- [ ] `git log`
-- [ ] `git diff`
-- [ ] `git show`
-- [ ] `git rm`
-- [ ] `git mv`
-- [ ] `git restore`
-- [ ] `git reset`
-- [ ] `git revert`
-- [ ] `git clean`
+- [X] `git init`
+- [X] `git status`
+- [X] `git add`
+- [X] `git commit`
+- [X] `git log`
+- [X] `git diff`
+- [X] `git show`
+- [X] `git rm`
+- [X] `git mv`
+- [X] `git restore`
+- [X] `git reset`
+- [X] `git revert`
+- [X] `git clean`
 
 #### 05. Remote Repository Management
 
@@ -283,11 +283,11 @@ GitHub-learning/
 ├── 03-repository-management/
 │   ├── README.md
 │   └── 01–12 official topic notebooks (.ipynb)
-├── 04-essential-git-commands/             (planned)
+├── 04-essential-git-commands/             (completed: 13 topics)
 ├── 05-remote-repository-management/       (planned)
 ├── 06-branching-merging/                  (planned)
 ├── 07-github-collaboration/               (planned)
-├── 08-github-repository-management/       (planned)
+├── 08-github-repository-management/       (in progress: 3 of 11 topics)
 ├── 09-advanced-git-concepts/              (planned)
 ├── 10-github-actions-cicd/                (planned)
 ├── 11-professional-git-workflow/          (planned)
