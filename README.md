@@ -255,7 +255,7 @@ The main objective is to understand version control, manage repositories, work w
 | 12. Real-World Projects & Practice   | 0 / 7              | 0%              | Not started           |
 | **Overall**                    | **43 / 124** | **34.7%** | **In progress** |
 
-**Current learning position:** Module 05 – Remote Repository Management. Topic 01: Understanding Remote Repositories completed and documented (1/10). Topics 02–10 are pending. Module 04 is complete (13/13).
+**Current learning position:** Module 05 – Remote Repository Management. Topic 02: Connecting Local and Remote Repositories in progress. Topic 01 is completed and documented (1/10); Topics 03–10 are pending. Module 04 is complete (13/13).
 
 **Mandatory topic-by-topic documentation workflow:**
 

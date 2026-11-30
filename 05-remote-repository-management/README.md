@@ -1,12 +1,13 @@
 # Module 05: Remote Repository Management
 
 ## Learning Objectives
+
 Understand how local repositories communicate with remote repositories and how to synchronize changes using Git.
 
 ## Topics
 
 - [X] 01. Understanding Remote Repositories
-- [ ] 02. Connecting Local and Remote Repositories
+- [X] 02. Connecting Local and Remote Repositories
 - [ ] 03. Understanding `origin`
 - [ ] 04. Adding Remote with `git remote add`
 - [ ] 05. Checking Remotes with `git remote -v`
@@ -18,12 +19,13 @@ Understand how local repositories communicate with remote repositories and how t
 
 ## Progress
 
-- Completed: 1/10
+- Completed: 2/10
 - Status: In Progress
 
 ## Learning Workflow
 
 For every topic:
+
 1. Understand the concept.
 2. Perform the practical.
 3. Create the topic notebook.
