@@ -130,7 +130,7 @@ The main objective is to understand version control, manage repositories, work w
 #### 05. Remote Repository Management
 
 - [X] Understanding Remote Repositories
-- [ ] Connecting Local and Remote Repositories
+- [X] Connecting Local and Remote Repositories
 - [ ] Understanding `origin`
 - [ ] Adding Remote with `git remote add`
 - [ ] Checking Remotes with `git remote -v`
@@ -245,7 +245,7 @@ The main objective is to understand version control, manage repositories, work w
 | 02. Git Installation & Configuration | 6 / 6              | 100%            | Completed             |
 | 03. Repository Management            | 12 / 12            | 100%            | Completed             |
 | 04. Essential Git Commands           | 13 / 13            | 100%            | Completed             |
-| 05. Remote Repository Management     | 1 / 10             | 10%             | In progress           |
+| 05. Remote Repository Management     | 2 / 10             | 20%             | In progress           |
 | 06. Branching & Merging              | 0 / 13             | 0%              | Not started           |
 | 07. GitHub Collaboration             | 0 / 10             | 0%              | Not started           |
 | 08. GitHub Repository Management     | 3 / 11             | 27.3%           | In progress           |
@@ -253,9 +253,9 @@ The main objective is to understand version control, manage repositories, work w
 | 10. GitHub Actions & CI/CD           | 0 / 11             | 0%              | Not started           |
 | 11. Professional Git Workflow        | 0 / 10             | 0%              | Not started           |
 | 12. Real-World Projects & Practice   | 0 / 7              | 0%              | Not started           |
-| **Overall**                    | **43 / 124** | **34.7%** | **In progress** |
+| **Overall**                    | **44 / 124** | **35.5%** | **In progress** |
 
-**Current learning position:** Module 05 – Remote Repository Management. Topic 02: Connecting Local and Remote Repositories in progress. Topic 01 is completed and documented (1/10); Topics 03–10 are pending. Module 04 is complete (13/13).
+**Current learning position:** Module 05 – Remote Repository Management. Topic 02: Connecting Local and Remote Repositories completed and documented (2/10). Topics 03–10 are pending. Module 04 is complete (13/13).
 
 **Mandatory topic-by-topic documentation workflow:**
 
