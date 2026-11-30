@@ -284,7 +284,7 @@ GitHub-learning/
 │   ├── README.md
 │   └── 01–12 official topic notebooks (.ipynb)
 ├── 04-essential-git-commands/             (learning completed: 13 topics; documentation improvements in progress)
-├── 05-remote-repository-management/       (in progress: Topic 01 documentation)
+├── 05-remote-repository-management/ (in progress: Topic 03 - Understanding origin)
 ├── 06-branching-merging/                  (planned)
 ├── 07-github-collaboration/               (planned)
 ├── 08-github-repository-management/       (in progress: 3 of 11 topics)
