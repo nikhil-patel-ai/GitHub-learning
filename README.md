@@ -131,7 +131,7 @@ The main objective is to understand version control, manage repositories, work w
 
 - [X] Understanding Remote Repositories
 - [X] Connecting Local and Remote Repositories
-- [ ] Understanding `origin`
+- [X] Understanding `origin`
 - [ ] Adding Remote with `git remote add`
 - [ ] Checking Remotes with `git remote -v`
 - [ ] Uploading Changes with `git push`
@@ -239,23 +239,23 @@ The main objective is to understand version control, manage repositories, work w
 
 ## 4. Learning Progress Tracker
 
-| Module                               | Completed Topics   | Progress        | Status                |
-| ------------------------------------ | ------------------ | --------------- | --------------------- |
-| 01. Git & GitHub Fundamentals        | 9 / 9              | 100%            | Completed             |
-| 02. Git Installation & Configuration | 6 / 6              | 100%            | Completed             |
-| 03. Repository Management            | 12 / 12            | 100%            | Completed             |
-| 04. Essential Git Commands           | 13 / 13            | 100%            | Completed             |
-| 05. Remote Repository Management     | 2 / 10             | 20%             | In progress           |
-| 06. Branching & Merging              | 0 / 13             | 0%              | Not started           |
-| 07. GitHub Collaboration             | 0 / 10             | 0%              | Not started           |
-| 08. GitHub Repository Management     | 3 / 11             | 27.3%           | In progress           |
-| 09. Advanced Git Concepts            | 0 / 12             | 0%              | Not started           |
-| 10. GitHub Actions & CI/CD           | 0 / 11             | 0%              | Not started           |
-| 11. Professional Git Workflow        | 0 / 10             | 0%              | Not started           |
-| 12. Real-World Projects & Practice   | 0 / 7              | 0%              | Not started           |
-| **Overall**                    | **44 / 124** | **35.5%** | **In progress** |
+| Module                               | Completed Topics    | Progress        | Status                |
+| ------------------------------------ | ------------------- | --------------- | --------------------- |
+| 01. Git & GitHub Fundamentals        | 9 / 9               | 100%            | Completed             |
+| 02. Git Installation & Configuration | 6 / 6               | 100%            | Completed             |
+| 03. Repository Management            | 12 / 12             | 100%            | Completed             |
+| 04. Essential Git Commands           | 13 / 13             | 100%            | Completed             |
+| 05. Remote Repository Management     | 3 / 10              | 30%             | In progress           |
+| 06. Branching & Merging              | 0 / 13              | 0%              | Not started           |
+| 07. GitHub Collaboration             | 0 / 10              | 0%              | Not started           |
+| 08. GitHub Repository Management     | 3 / 11              | 27.3%           | In progress           |
+| 09. Advanced Git Concepts            | 0 / 12              | 0%              | Not started           |
+| 10. GitHub Actions & CI/CD           | 0 / 11              | 0%              | Not started           |
+| 11. Professional Git Workflow        | 0 / 10              | 0%              | Not started           |
+| 12. Real-World Projects & Practice   | 0 / 7               | 0%              | Not started           |
+| **Overall**                    | **45 / 124** | **36.3%** | **In progress** |
 
-**Current learning position:** Module 05 – Remote Repository Management. Topic 02: Connecting Local and Remote Repositories completed and documented (2/10). Topics 03–10 are pending. Module 04 is complete (13/13).
+**Current learning position:** Module 05 – Remote Repository Management. Topic 03: Understanding `origin` completed and documented (3/10). Topic 04: Adding Remote with `git remote add` is next. Module 04 is complete (13/13).
 
 **Mandatory topic-by-topic documentation workflow:**
 
@@ -284,7 +284,7 @@ GitHub-learning/
 │   ├── README.md
 │   └── 01–12 official topic notebooks (.ipynb)
 ├── 04-essential-git-commands/             (learning completed: 13 topics; documentation improvements in progress)
-├── 05-remote-repository-management/ (in progress: Topic 03 - Understanding origin)
+├── 05-remote-repository-management/ (in progress: Topic 04 - Adding Remote with git remote add)
 ├── 06-branching-merging/                  (planned)
 ├── 07-github-collaboration/               (planned)
 ├── 08-github-repository-management/       (in progress: 3 of 11 topics)

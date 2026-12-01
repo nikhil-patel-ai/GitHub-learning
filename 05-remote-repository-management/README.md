@@ -8,7 +8,7 @@ Understand how local repositories communicate with remote repositories and how t
 
 - [X] 01. Understanding Remote Repositories
 - [X] 02. Connecting Local and Remote Repositories
-- [ ] 03. Understanding `origin`
+- [X] 03. Understanding `origin`
 - [ ] 04. Adding Remote with `git remote add`
 - [ ] 05. Checking Remotes with `git remote -v`
 - [ ] 06. Uploading Changes with `git push`
@@ -19,7 +19,7 @@ Understand how local repositories communicate with remote repositories and how t
 
 ## Progress
 
-- Completed: 2/10
+- Completed: 3/10
 - Status: In Progress
 
 ## Learning Workflow
