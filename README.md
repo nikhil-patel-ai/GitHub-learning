@@ -60,11 +60,11 @@ The main objective is to understand version control, manage repositories, work w
 
 | No. | Module                                                                    | Topics | Status             |
 | --- | ------------------------------------------------------------------------- | ------ | ------------------ |
-| 01  | [Git &amp; GitHub Fundamentals](01-git-github-fundamentals/)               | 9      | Completed          |
-| 02  | [Git Installation &amp; Configuration](02-git-installation-configuration/) | 6      | Completed          |
-| 03  | [Repository Management](03-repository-management/)                         | 12     | Completed          |
-| 04  | [Essential Git Commands](04-essential-git-commands/)                       | 13     | Completed          |
-| 05  | Remote Repository Management                                              | 10     | In progress(4/13)  |
+| 01  | [Git &amp; GitHub Fundamentals](01-git-github-fundamentals/)               | 9      | Completed (9/9)    |
+| 02  | [Git Installation &amp; Configuration](02-git-installation-configuration/) | 6      | Completed (6/6)    |
+| 03  | [Repository Management](03-repository-management/)                         | 12     | Completed (12/12)  |
+| 04  | [Essential Git Commands](04-essential-git-commands/)                       | 13     | Completed (13/13)  |
+| 05  | Remote Repository Management                                              | 10     | In progress(4/10)  |
 | 06  | Branching & Merging                                                       | 13     | Not started        |
 | 07  | GitHub Collaboration                                                      | 10     | Not started        |
 | 08  | [GitHub Repository Management](08-github-repository-management/)           | 11     | In progress (3/11) |
@@ -253,7 +253,7 @@ The main objective is to understand version control, manage repositories, work w
 | 10. GitHub Actions & CI/CD           | 0 / 11             | 0%              | Not started           |
 | 11. Professional Git Workflow        | 0 / 10             | 0%              | Not started           |
 | 12. Real-World Projects & Practice   | 0 / 7              | 0%              | Not started           |
-| **Overall**                    | **46 / 124** | **37.1%** | **In progress** |
+| **Overall**                    | **47 / 124** | **37.9%** | **In progress** |
 
 **Current learning position:** Module 05 – Remote Repository Management. Topic 04: Adding Remote with `git remote add` completed and documented (4/10). Topic 05: Checking Remotes with `git remote -v` is next. Module 04 is complete (13/13).
 
