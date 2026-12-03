@@ -11,7 +11,7 @@ Understand how local repositories communicate with remote repositories and how t
 - [X] 03. Understanding `origin`
 - [X] 04. Adding Remote with `git remote add`
 - [X] 05. Checking Remotes with `git remote -v`
-- [ ] 06. Uploading Changes with `git push`
+- [X] 06. Uploading Changes with `git push`
 - [ ] 07. Downloading Changes with `git pull`
 - [ ] 08. Fetching Changes with `git fetch`
 - [ ] 09. Understanding Push vs Pull vs Fetch
@@ -19,8 +19,8 @@ Understand how local repositories communicate with remote repositories and how t
 
 ## Progress
 
-- Completed: 5/10
-- Progress: 50%
+- Completed: 6/10
+- Progress: 60%
 - Status: In Progress
 
 ## Learning Workflow
