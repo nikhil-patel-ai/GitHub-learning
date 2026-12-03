@@ -425,3 +425,6 @@ This repository is updated continuously with:
 **GitHub:** [@nikhil-patel-ai](https://github.com/nikhil-patel-ai)
 
 **Repository:** [GitHub-learning](https://github.com/nikhil-patel-ai/GitHub-learning)
+
+
+<!-- Topic 06: Practising git push -->
