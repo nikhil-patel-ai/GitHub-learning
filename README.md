@@ -64,7 +64,7 @@ The main objective is to understand version control, manage repositories, work w
 | 02  | [Git Installation &amp; Configuration](02-git-installation-configuration/) | 6      | Completed (6/6)    |
 | 03  | [Repository Management](03-repository-management/)                         | 12     | Completed (12/12)  |
 | 04  | [Essential Git Commands](04-essential-git-commands/)                       | 13     | Completed (13/13)  |
-| 05  | Remote Repository Management                                              | 10     | In progress (5/10) |
+| 05  | Remote Repository Management                                              | 10     | In progress (6/10) |
 | 06  | Branching & Merging                                                       | 13     | Not started        |
 | 07  | GitHub Collaboration                                                      | 10     | Not started        |
 | 08  | [GitHub Repository Management](08-github-repository-management/)           | 11     | In progress (3/11) |
@@ -134,7 +134,7 @@ The main objective is to understand version control, manage repositories, work w
 - [X] Understanding `origin`
 - [X] Adding Remote with `git remote add`
 - [X] Checking Remotes with `git remote -v`
-- [ ] Uploading Changes with `git push`
+- [X] Uploading Changes with `git push`
 - [ ] Downloading Changes with `git pull`
 - [ ] Fetching Changes with `git fetch`
 - [ ] Understanding Push vs Pull vs Fetch
@@ -245,7 +245,7 @@ The main objective is to understand version control, manage repositories, work w
 | 02. Git Installation & Configuration | 6 / 6              | 100%            | Completed             |
 | 03. Repository Management            | 12 / 12            | 100%            | Completed             |
 | 04. Essential Git Commands           | 13 / 13            | 100%            | Completed             |
-| 05. Remote Repository Management     | 5 / 10             | 50%             | In progress           |
+| 05. Remote Repository Management     | 6 / 10             | 60%             | In progress           |
 | 06. Branching & Merging              | 0 / 13             | 0%              | Not started           |
 | 07. GitHub Collaboration             | 0 / 10             | 0%              | Not started           |
 | 08. GitHub Repository Management     | 3 / 11             | 27.3%           | In progress           |
@@ -253,9 +253,9 @@ The main objective is to understand version control, manage repositories, work w
 | 10. GitHub Actions & CI/CD           | 0 / 11             | 0%              | Not started           |
 | 11. Professional Git Workflow        | 0 / 10             | 0%              | Not started           |
 | 12. Real-World Projects & Practice   | 0 / 7              | 0%              | Not started           |
-| **Overall**                    | **48 / 124** | **38.7%** | **In progress** |
+| **Overall**                    | **49 / 124** | **39.5%** | **In progress** |
 
-**Current learning position:** Module 05 – Remote Repository Management. Topic 05: Checking Remotes with `git remote -v` completed and documented (5/10). Topic 06: Uploading Changes with `git push` is next. Module 04 is complete (13/13).
+**Current learning position:** Module 05 – Remote Repository Management. Topic 06: Uploading Changes with `git push` completed and documented (6/10). Topic 07: Downloading Changes with `git pull` is next. Module 04 is complete (13/13).
 
 **Mandatory topic-by-topic documentation workflow:**
 
@@ -284,7 +284,7 @@ GitHub-learning/
 │   ├── README.md
 │   └── 01–12 official topic notebooks (.ipynb)
 ├── 04-essential-git-commands/             (learning completed: 13 topics; documentation improvements in progress)
-├── 05-remote-repository-management/ (in progress: Topic 06 - Uploading Changes with git push)
+├── 05-remote-repository-management/ (in progress: Topic 07 - Downloading Changes with git pull)
 ├── 06-branching-merging/                  (planned)
 ├── 07-github-collaboration/               (planned)
 ├── 08-github-repository-management/       (in progress: 3 of 11 topics)
@@ -426,5 +426,3 @@ This repository is updated continuously with:
 
 **Repository:** [GitHub-learning](https://github.com/nikhil-patel-ai/GitHub-learning)
 
-
-<!-- Topic 06: Practising git push -->
