@@ -64,7 +64,7 @@ The main objective is to understand version control, manage repositories, work w
 | 02  | [Git Installation &amp; Configuration](02-git-installation-configuration/) | 6      | Completed (6/6)    |
 | 03  | [Repository Management](03-repository-management/)                         | 12     | Completed (12/12)  |
 | 04  | [Essential Git Commands](04-essential-git-commands/)                       | 13     | Completed (13/13)  |
-| 05  | [Remote Repository Management](05-remote-repository-management)            | 10     | In progress (9/10) |
+| 05  | [Remote Repository Management](05-remote-repository-management)            | 10     | In progress (8/10) |
 | 06  | Branching & Merging                                                       | 13     | Not started        |
 | 07  | GitHub Collaboration                                                      | 10     | Not started        |
 | 08  | [GitHub Repository Management](08-github-repository-management/)           | 11     | In progress (3/11) |
