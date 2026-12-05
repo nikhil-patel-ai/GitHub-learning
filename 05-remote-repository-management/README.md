@@ -40,7 +40,7 @@ You should be familiar with:
 | 06 | Uploading Changes with `git push` | [Open notebook](06_uploading_changes_with_git_push.ipynb) | Completed |
 | 07 | Downloading Changes with `git pull` | [Open notebook](07_downloading_changes_with_git_pull.ipynb) | Completed |
 | 08 | Fetching Changes with `git fetch` | [Open notebook](08_fetching_changes_with_git_fetch.ipynb) | Completed |
-| 09 | Understanding Push vs Pull vs Fetch | Coming soon | Pending |
+| 09 | Understanding Push vs Pull vs Fetch | [Open notebook](09_understanding_push_vs_pull_vs_fetch.ipynb) | Completed |
 | 10 | Setting Upstream Branches | Coming soon | Pending |
 
 ## 5. Key Concepts
@@ -126,14 +126,13 @@ Use the topic notebooks for detailed explanations and answers. Important questio
 | Metric | Status |
 |---|---:|
 | Total topics | 10 |
-| Completed topics | 8 |
-| Remaining topics | 2 |
-| Completion | 80% |
+| Completed topics | 9 |
+| Remaining topics | 1 |
+| Completion | 90% |
 | Module status | In Progress |
-| Next topic | 09 – Understanding Push vs Pull vs Fetch |
+| Next topic | 10 – Setting Upstream Branches |
 
-- [x] Topics 01–08 completed and documented.
-- [ ] Topic 09 – Understanding Push vs Pull vs Fetch.
+- [x] Topics 01–09 completed and documented.
 - [ ] Topic 10 – Setting Upstream Branches.
 
 ## 11. Learning Workflow
