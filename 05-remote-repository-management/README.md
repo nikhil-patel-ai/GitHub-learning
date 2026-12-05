@@ -13,14 +13,14 @@ Understand how local repositories communicate with remote repositories and how t
 - [X] 05. Checking Remotes with `git remote -v`
 - [X] 06. Uploading Changes with `git push`
 - [X] 07. Downloading Changes with `git pull`
-- [ ] 08. Fetching Changes with `git fetch`
+- [X] 08. Fetching Changes with `git fetch`
 - [ ] 09. Understanding Push vs Pull vs Fetch
 - [ ] 10. Setting Upstream Branches
 
 ## Progress
 
-- Completed: 7/10
-- Progress: 70%
+- Completed: 8/10
+- Progress: 80%
 - Status: In Progress
 
 ## Learning Workflow
