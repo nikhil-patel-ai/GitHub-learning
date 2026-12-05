@@ -64,7 +64,7 @@ The main objective is to understand version control, manage repositories, work w
 | 02  | [Git Installation &amp; Configuration](02-git-installation-configuration/) | 6      | Completed (6/6)    |
 | 03  | [Repository Management](03-repository-management/)                         | 12     | Completed (12/12)  |
 | 04  | [Essential Git Commands](04-essential-git-commands/)                       | 13     | Completed (13/13)  |
-| 05  | [Remote Repository Management](05-remote-repository-management)            | 10     | In progress (8/10) |
+| 05  | [Remote Repository Management](05-remote-repository-management)            | 10     | In progress (9/10) |
 | 06  | Branching & Merging                                                       | 13     | Not started        |
 | 07  | GitHub Collaboration                                                      | 10     | Not started        |
 | 08  | [GitHub Repository Management](08-github-repository-management/)           | 11     | In progress (3/11) |
@@ -137,7 +137,7 @@ The main objective is to understand version control, manage repositories, work w
 - [X] Uploading Changes with `git push`
 - [X] Downloading Changes with `git pull`
 - [X] Fetching Changes with `git fetch`
-- [ ] Understanding Push vs Pull vs Fetch
+- [X] Understanding Push vs Pull vs Fetch
 - [ ] Setting Upstream Branches
 
 #### 06. Branching & Merging
@@ -245,7 +245,7 @@ The main objective is to understand version control, manage repositories, work w
 | 02. Git Installation & Configuration | 6 / 6              | 100%            | Completed             |
 | 03. Repository Management            | 12 / 12            | 100%            | Completed             |
 | 04. Essential Git Commands           | 13 / 13            | 100%            | Completed             |
-| 05. Remote Repository Management     | 8 / 10             | 80%             | In progress           |
+| 05. Remote Repository Management     | 9 / 10             | 90%             | In progress           |
 | 06. Branching & Merging              | 0 / 13             | 0%              | Not started           |
 | 07. GitHub Collaboration             | 0 / 10             | 0%              | Not started           |
 | 08. GitHub Repository Management     | 3 / 11             | 27.3%           | In progress           |
@@ -253,9 +253,9 @@ The main objective is to understand version control, manage repositories, work w
 | 10. GitHub Actions & CI/CD           | 0 / 11             | 0%              | Not started           |
 | 11. Professional Git Workflow        | 0 / 10             | 0%              | Not started           |
 | 12. Real-World Projects & Practice   | 0 / 7              | 0%              | Not started           |
-| **Overall**                    | **51 / 124** | **41.1%** | **In progress** |
+| **Overall**                    | **52 / 124** | **41.9%** | **In progress** |
 
-**Current learning position:** Module 05 – Remote Repository Management. Topic 08: Fetching Changes with `git fetch` completed and documented (8/10). Next: Topic 09 – Understanding Push vs Pull vs Fetch.
+**Current learning position:** Module 05 – Remote Repository Management. Topic 09: Understanding Push vs Pull vs Fetch completed and documented (9/10). Next: Topic 10 – Setting Upstream Branches.
 
 **Mandatory topic-by-topic documentation workflow:**
 
@@ -284,7 +284,7 @@ GitHub-learning/
 │   ├── README.md
 │   └── 01–12 official topic notebooks (.ipynb)
 ├── 04-essential-git-commands/             (learning completed: 13 topics; documentation improvements in progress)
-├── 05-remote-repository-management/ (in progress: Topic 09 - Understanding Push vs Pull vs Fetch)
+├── 05-remote-repository-management/ (in progress: Topic 10 - Setting Upstream Branches)
 ├── 06-branching-merging/                  (planned)
 ├── 07-github-collaboration/               (planned)
 ├── 08-github-repository-management/       (in progress: 3 of 11 topics)
